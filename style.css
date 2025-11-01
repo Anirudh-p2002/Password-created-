@@ -1,0 +1,45 @@
+.btn-close {
+    font-size: 10px;
+    border: 1px solid red;
+    border-radius: 50%;
+    color: red;
+}
+nav {
+    background-color: #ff4400cf;
+    color: white;
+    padding: 10px;
+    height: 15vh;
+
+}
+nav.container {
+    max-width: 100%;
+    display: flex;
+    align-items: center;
+    z-index: 1;
+    top: 0;
+
+}
+.buttonfn {
+    position: absolute;
+    right: flex;
+    
+}
+.logo {
+    font-size: 1rem;
+    font-family: 'Franklin Gothic Meadium', 'Arial Narrow',Arial, sans-serif;
+    text-decoration: none;
+    color: white;
+    /* margin-left: 10rem; */
+    display: flex;
+}
+.designm{
+    margin: 0 10px auto;
+    font-size: 9px;
+    border-radius: 180% 180% 0 0;
+    border: 10px;
+    display: flex;
+    justify-content: center;
+}
+card {
+    margin: 20px;
+}
